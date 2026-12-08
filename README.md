@@ -14,11 +14,7 @@ farbig markiert und rechts in einer Liste mit Korrekturvorschlägen angezeigt.
 
 ![Oberfläche des PDF-Prüfers](screenshots/ui.png)
 
-> Das Bild oben ist noch eine Designvorschau. Für einen echten Screenshot die
-> Demo öffnen, ein PDF prüfen, einen Screenshot machen und damit die Datei
-> **`screenshots/ui.png`** überschreiben:
-> `git add screenshots/ui.png && git commit -m "Echter Screenshot" && git push`.
-> Ein kurzes GIF (PDF öffnen → prüfen → Fehler anklicken) wirkt noch besser.
+*Designvorschau der Oberfläche. Am besten ausprobieren: die Live-Demo oben öffnen und ein deutsches PDF prüfen.*
 
 ## Was es kann
 
